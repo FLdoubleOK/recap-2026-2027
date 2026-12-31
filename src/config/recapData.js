@@ -15,9 +15,9 @@ import slide6DinnerVenueImg from '../assets/images/slide6-dinner-venue.jpg';
  */
 
 export const RECAP_CONFIG = {
-  // รหัสผ่าน 6 หลัก (วันเดือนปี เช่น DDMMYY) - ค่าเริ่มต้นคือ '000000'
-  passcode: '000000',
-  passcodeHint: 'DD • MM • YY (default: 000000)',
+  // รหัสผ่าน 6 หลัก (วันเดือนปี DDMMYY)
+  passcode: '190224',
+  passcodeHint: 'วันพิเศษของเรา DD • MM • YY',
 
   // เสียงพื้นหลัง (สามารถเปลี่ยนเป็นลิงก์ MP3 หรือวางไฟล์ใน src/assets/audio/ ได้เลย)
   audioUrl: bgmAudio,

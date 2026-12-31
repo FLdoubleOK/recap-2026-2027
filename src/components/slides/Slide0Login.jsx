@@ -30,7 +30,7 @@ export default function Slide0Login({ onUnlock }) {
         onUnlock();
       }, 360);
     } else {
-      setErrorMsg('รหัสยังไม่ถูกน้า ลองนึกวันพิเศษของเราดูอีกที (ค่าเริ่มต้น 000000)');
+      setErrorMsg('รหัสยังไม่ถูกน้า ลองนึกวันพิเศษของเราดูอีกที (DDMMYY)');
       setShaking(true);
       setDigits(Array(PIN_LENGTH).fill(''));
       setTimeout(() => {
