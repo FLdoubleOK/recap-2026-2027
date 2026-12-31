@@ -31,7 +31,7 @@ export default function Slide4Appreciation({ onNext }) {
         {title}
       </h1>
 
-      <div className="gallery-grid" role="list" aria-label="แกลเลอรี่ความทรงจำ 6 คูณ 3">
+      <div className="gallery-grid" role="list" aria-label="แกลเลอรี่ความทรงจำ 14 รูป">
         {galleryPhotos.map((photo) => (
           <button
             key={photo.id}

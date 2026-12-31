@@ -6,7 +6,24 @@ import memoryPicnicImg from '../assets/images/memory-picnic.jpg';
 import memorySparklersImg from '../assets/images/memory-sparklers.jpg';
 import memoryTwilightImg from '../assets/images/memory-twilight.jpg';
 import slide5AnniversaryImg from '../assets/images/slide5-anniversary.jpg';
-import slide6DinnerVenueImg from '../assets/images/slide6-dinner-venue.jpg';
+import chapter01Img from '../assets/images/Chapter 01.jpg';
+import chapter02Img from '../assets/images/Chapter 02.jpg';
+import chapter03Img from '../assets/images/Chapter 03.jpg';
+import haidilaoBuffetImg from '../assets/images/haidilao-buffet.jpg';
+import img0062 from '../assets/images/gallery/IMG_0062.jpg';
+import img0107 from '../assets/images/gallery/IMG_0107.jpg';
+import img0393 from '../assets/images/gallery/IMG_0393.jpg';
+import img0405 from '../assets/images/gallery/IMG_0405.jpg';
+import img0426 from '../assets/images/gallery/IMG_0426.jpg';
+import img0438 from '../assets/images/gallery/IMG_0438.jpg';
+import img0702 from '../assets/images/gallery/IMG_0702.jpg';
+import img0873 from '../assets/images/gallery/IMG2.jpg';
+import img6096 from '../assets/images/gallery/IMG3.jpg';
+import img9355 from '../assets/images/gallery/IMG_9355.jpg';
+import img9525 from '../assets/images/gallery/IMG_9525.jpg';
+import img9532 from '../assets/images/gallery/IMG_9532.jpg';
+import img9844 from '../assets/images/gallery/IMG_9844.jpg';
+import img9982 from '../assets/images/gallery/IMG_9982.jpg';
 
 /**
  * Central configuration for the "Recap 2026 -> New Year 2027" romantic web app.
@@ -53,33 +70,33 @@ export const RECAP_CONFIG = {
     memories: [
       {
         id: 'first-meet',
-        date: '14 FEB 2026',
+        date: '03 JAN 2024',
         badge: 'Chapter 01',
         title: 'เจอกันครั้งแรก',
         description:
-          'วันธรรมดาที่กลายเป็นวันพิเศษ แค่รอยยิ้มแรกกับกาแฟคนละแก้ว ก็ทำให้รู้เลยว่าปีนี้จะไม่เหมือนเดิมอีกต่อไป',
-        image: memoryCafeImg,
-        imageAlt: 'Two strawberry iced lattes and a mini pink cake at a sunlit cafe',
+          'วันธรรมดาที่กลายเป็นวันพิเศษ แค่รอยยิ้มแรกกับการนั่งรถไฟฟ้าด้วยกัน ก็ทำให้รู้เลยว่าปีนี้จะไม่เหมือนเดิมอีกต่อไป',
+        image: chapter01Img,
+        imageAlt: 'Chapter 01 — เจอกันครั้งแรก',
       },
       {
         id: 'our-trip',
-        date: '18 JUL 2026',
+        date: '15 JUL 2024',
         badge: 'Chapter 02',
-        title: 'ทริปเที่ยวด้วยกัน',
+        title: 'ทริปเที่ยวแรกด้วยกัน',
         description:
-          'ปิกนิกกลางแสงเย็น ถ่ายรูปฟิล์มเก็บไว้เต็มม้วน หัวเราะกันจนลืมเวลา เป็นทริปที่อยากย้อนกลับไปซ้ำอีกหลายๆ รอบ',
-        image: memoryPicnicImg,
-        imageAlt: 'Pink floral picnic blanket with strawberries and vintage film camera at golden hour',
+          'กลับไปจุดเริ่มต้มที่เจอกันครั้งแรกในสถานะใหม่ มีทั้งหัวเราะกันจนลืมเวลา เป็นทริปที่อยากย้อนกลับไปซ้ำอีกหลายๆ รอบ',
+        image: chapter02Img,
+        imageAlt: 'Chapter 02 — ทริปเที่ยวแรกด้วยกัน',
       },
       {
         id: 'became-official',
-        date: '24 OCT 2026',
+        date: '19 FEB 2024',
         badge: 'Chapter 03',
         title: 'วันที่ขอเป็นแฟน',
         description:
-          'แสงไฟเย็นริมทะเลกับคำถามที่ตั้งใจเก็บไว้นานที่สุด ขอบคุณที่ตอบตกลงและยอมเดินข้างกันตั้งแต่วันนั้นนะ',
-        image: memorySparklersImg,
-        imageAlt: 'Holding sparklers together by the sea at pastel sunset',
+          'คำถามที่ตั้งใจเก็บไว้นานที่สุด ขอบคุณที่ตอบตกลงและยอมเดินข้างกันตั้งแต่วันนั้นนะ',
+        image: chapter03Img,
+        imageAlt: 'Chapter 03 — วันที่ขอเป็นแฟน',
       },
     ],
     nextLabel: 'ถัดไป',
@@ -97,67 +114,62 @@ export const RECAP_CONFIG = {
     },
   },
 
-  // สไลด์ 4 - ความซาบซึ้งใจ (Gallery Grid 6x3 = 18 รูป)
+  // สไลด์ 4 - ความซาบซึ้งใจ (Gallery Grid 7x2 = 14 รูป)
   slide4: {
     eyebrow: 'APPRECIATION • 2026',
     title: 'Thank you for this year, babe',
     message: 'Thank you, for every thing in this year. You made me special',
     subNote: 'ขอบคุณที่อยู่ข้างกันในทุกวันธรรมดาและทุกวันสำคัญ เธอคือของขวัญที่ดีที่สุดของปี 2026 เลยนะ',
     nextLabel: 'ถัดไป',
-    // แกลเลอรี่ 18 ช่อง (Grid 6x3 บนจอ Desktop/iPad และ 3x6 บนมือถือ)
-    // เปลี่ยน URL รูปแต่ละช่องเป็นรูปคู่ของคุณได้เลยครับ
+    // แกลเลอรี่ 14 รูปจากไฟล์ IMG* (Grid 7x2 บนจอ Desktop/iPad และ 2x7 บนมือถือ)
     galleryPhotos: [
-      { id: 1, src: slide1WelcomeImg, caption: 'Morning Coffee' },
-      { id: 2, src: memoryCafeImg, caption: 'Sweet Date' },
-      { id: 3, src: memoryPicnicImg, caption: 'Golden Picnic' },
-      { id: 4, src: memorySparklersImg, caption: 'Seaside Glow' },
-      { id: 5, src: memoryTwilightImg, caption: 'Matcha Dusk' },
-      { id: 6, src: slide2SurpriseImg, caption: 'Little Letter' },
-      { id: 7, src: slide5AnniversaryImg, caption: 'Pink Fireworks' },
-      { id: 8, src: memoryPicnicImg, caption: 'Film Roll #08' },
-      { id: 9, src: memoryCafeImg, caption: 'Tiny Cake' },
-      { id: 10, src: memoryTwilightImg, caption: 'Fairy Lights' },
-      { id: 11, src: slide1WelcomeImg, caption: 'Peony Bloom' },
-      { id: 12, src: memorySparklersImg, caption: 'Warm Hands' },
-      { id: 13, src: slide2SurpriseImg, caption: 'Silk Ribbon' },
-      { id: 14, src: memoryCafeImg, caption: 'Weekend Vibe' },
-      { id: 15, src: slide5AnniversaryImg, caption: 'Countdown Sky' },
-      { id: 16, src: memoryTwilightImg, caption: 'Cozy Window' },
-      { id: 17, src: memoryPicnicImg, caption: 'Strawberries' },
-      { id: 18, src: memorySparklersImg, caption: 'Forever 2027' },
+      { id: 1, src: img0062, caption: 'จุ่มแรกในชีวิต รับทราบ' },
+      { id: 2, src: img0107, caption: 'งานรับทราบบบบ 2026' },
+      { id: 3, src: img0393, caption: 'ดอยหลวงเชียงดาว 2026' },
+      { id: 4, src: img0405, caption: 'ขี้แอคได้ใคร' },
+      { id: 5, src: img0426, caption: 'The Sun & My love' },
+      { id: 6, src: img0438, caption: 'ลิงภูเขา' },
+      { id: 7, src: img0702, caption: 'ปลาเผา I loverrr' },
+      { id: 8, src: img0873, caption: 'Khao Lom Muak Peak' },
+      { id: 9, src: img6096, caption: 'Beach Sunset Smile' },
+      { id: 10, src: img9355, caption: 'รองเท้าใหม่ค ใส่ครั้งแรก' },
+      { id: 11, src: img9525, caption: 'ขอบคุณนะ' },
+      { id: 12, src: img9532, caption: 'ทำให้รู้จักหม่าล่าาาาาา' },
+      { id: 13, src: img9844, caption: 'อร่อย มากก 2026' },
+      { id: 14, src: img9982, caption: 'หม่าล่า Lover' },
     ],
   },
 
   // สไลด์ 5 - วันครบรอบ + New Year 2027 Celebration
   slide5: {
     eyebrow: 'CELEBRATING US • 2026 → 2027',
-    title: 'Happy Anniversary my love',
+    title: 'Happy new year 2027',
     image: slide5AnniversaryImg, // เปลี่ยนเป็น URL รูปของคุณได้เลย
     imageAlt: 'Pastel pink and gold New Year fireworks reflected on calm water',
     message: 'I love you',
-    subtext: 'สวัสดีปีใหม่ 2027 และสุขสันต์วันครบรอบของเรา ขอให้ทุกปีต่อจากนี้มีเธออยู่ข้างๆ แบบนี้ตลอดไป',
+    subtext: 'สวัสดีปีใหม่ 2027 ขอให้ทุกปีต่อจากนี้มีเธออยู่ข้างๆ แบบนี้ตลอดไปนะ',
     ctaLabel: "Let's go for out Dinner",
   },
 
   // สไลด์ 6 - คำเชิญทานมื้อค่ำสุดพรีเมียม
   slide6: {
-    eyebrow: 'NEW YEAR’S EVE RESERVATION',
-    title: 'An Intimate Dinner for Two',
+    eyebrow: 'DINNER RESERVATION • 16 JAN 2026',
+    title: 'Dinner at Haidilao Buffet',
     subtitle:
-      'คืนส่งท้ายปี 2026 ต้อนรับปี 2027 นี้ ขอจองเวลาของเธอไว้สำหรับมื้อค่ำสุดพิเศษใต้แสงเทียนและวิวเมืองด้วยกันนะ',
+      'ขอจองเวลาของเธอไว้สำหรับมื้อค่ำหม้อไฟสุดพิเศษด้วยกันในวันที่ 16 มกราคม 2026 นี้นะ',
     details: [
-      { label: 'Date', value: '31 December 2026' },
-      { label: 'Time', value: '19:30 น. — Midnight' },
-      { label: 'Dress Code', value: 'Evening Chic' },
+      { label: 'Date', value: '16 January 2026' },
+      { label: 'Time', value: '19:30 น.' },
+      { label: 'Dress Code', value: 'Smart Casual' },
     ],
     yesLabel: 'ตกลง ไปกันเลย',
     noLabel: 'ปฏิเสธ',
     venue: {
-      name: 'Skyline Rose Rooftop Dining',
-      location: '58th Floor • Chao Phraya River View, Bangkok',
-      note: 'โต๊ะริมระเบียงพร้อมวิวพลุปีใหม่ 2027 จองไว้เรียบร้อยแล้ว เตรียมตัวสวยๆ รอได้เลยนะที่รัก',
-      image: slide6DinnerVenueImg, // เปลี่ยนเป็น URL รูปสถานที่จริงได้เลย
-      imageAlt: 'Candlelit luxury rooftop restaurant table overlooking city lights at twilight',
+      name: 'Haidilao Buffet',
+      location: 'Central Rama 3 • 5th Floor, Bangkok',
+      note: 'เตรียมตัวไปอิ่มอร่อยกับหม้อไฟร้อนๆ ที่ Haidilao Buffet เซ็นทรัลพระราม 3 ด้วยกันนะ วันที่ 16 มกราคม 2026 เจอกันครับ',
+      image: haidilaoBuffetImg, // เปลี่ยนเป็น URL รูปสถานที่จริงได้เลย
+      imageAlt: 'Warm candlelit Chinese hotpot dinner for two with four-grid broth pot, sliced wagyu beef, shrimp, vegetables, and dipping sauces',
     },
   },
 };

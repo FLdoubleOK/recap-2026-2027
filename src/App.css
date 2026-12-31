@@ -409,7 +409,7 @@
 }
 
 .glass-card--wide {
-  max-inline-size: 920px;
+  max-inline-size: 1080px;
 }
 
 .glass-card--luxury {
@@ -446,8 +446,8 @@
 
 /* ---------- Media Frames ---------- */
 .hero-photo-frame {
-  inline-size: 100%;
-  max-inline-size: 460px;
+  inline-size: fit-content;
+  max-inline-size: min(100%, 540px);
   padding: 0.55rem;
   border-radius: var(--radius-lg);
   background: rgba(255, 255, 255, 0.78);
@@ -456,9 +456,12 @@
 }
 
 .hero-photo {
-  inline-size: 100%;
-  aspect-ratio: 4 / 3;
-  object-fit: cover;
+  display: block;
+  inline-size: auto;
+  block-size: auto;
+  max-inline-size: 100%;
+  max-block-size: min(62dvh, 560px);
+  object-fit: contain;
   border-radius: calc(var(--radius-lg) - 6px);
 }
 
@@ -725,9 +728,11 @@
 }
 
 .timeline-card__media {
+  display: block;
   inline-size: 100%;
-  aspect-ratio: 16 / 10;
-  object-fit: cover;
+  block-size: auto;
+  max-block-size: 640px;
+  object-fit: contain;
   border-radius: var(--radius-sm);
 }
 
@@ -966,15 +971,15 @@
 .gallery-grid {
   inline-size: 100%;
   display: grid;
-  /* Mobile 393px: 3 columns x 6 rows (clean, crisp, zero horizontal overflow) */
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  /* Mobile 393px: 2 columns x 7 rows (14 items, balanced with zero orphans) */
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 0.55rem;
 }
 
-/* iPad & Desktop: exact 6 columns x 3 rows (18 items) */
+/* iPad & Desktop: exact 7 columns x 2 rows (14 items) */
 @media (min-width: 720px) {
   .gallery-grid {
-    grid-template-columns: repeat(6, minmax(0, 1fr));
+    grid-template-columns: repeat(7, minmax(0, 1fr));
     gap: 0.72rem;
   }
 }
@@ -1054,9 +1059,11 @@
 }
 
 .lightbox-dialog__img {
+  display: block;
   inline-size: 100%;
-  aspect-ratio: 1 / 1;
-  object-fit: cover;
+  block-size: auto;
+  max-block-size: min(72dvh, 560px);
+  object-fit: contain;
   border-radius: var(--radius-md);
 }
 
